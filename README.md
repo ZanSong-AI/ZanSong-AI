@@ -19,7 +19,7 @@ My work connects healthcare data, financial risk, and workflows people can inspe
 
 **What changed in a provider directory—and what evidence supports it?** ProviderGraph turns versioned public-source snapshots into investigation timelines an analyst can inspect.
 
-My focus is the investigation workflow, evidence requirements, and evaluation scenarios, developed with AI assistance. Three design choices shape the system:
+I focused on how analysts investigate a change, what evidence they need, and how to test the workflow.
 
 - **Keep the history:** versioned snapshots and source references make changes traceable.
 - **Bound the agent:** the local model can propose a tool; deterministic policy controls execution.
@@ -103,7 +103,7 @@ My undergraduate thesis connects finance, multi-table feature engineering, Light
 
 Start with a useful question. Make data definitions explicit. Compare against a baseline. Keep the evidence traceable and the limits visible.
 
-These independent AI projects were developed with AI assistance. Public demos use public or synthetic data; employer data and internal artifacts are not included. [Development and ownership →](https://github.com/ZanSong-AI/localops-agent/blob/main/docs/OWNERSHIP.md)
+The demos use public or synthetic data. Employer data and internal materials stay private. [LocalOps design decisions →](https://github.com/ZanSong-AI/localops-agent/blob/main/docs/OWNERSHIP.md)
 
 ---
 
