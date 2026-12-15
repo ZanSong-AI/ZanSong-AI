@@ -31,6 +31,6 @@ The work connected financial questions with data collection and analysis. My Hom
 - [Creator Commerce Governance Agent](https://github.com/ZanSong-AI/creator-commerce-governance-agent): policy evidence, media processing, and approval workflows.
 - [LocalOps Agent](https://github.com/ZanSong-AI/localops-agent): local-first evidence extraction and task proposals.
 
-The public AI systems were developed with AI assistance. Their repositories document design choices, evaluation evidence, and limitations. Academic projects and independent demos are presented separately from employment experience; institutional names describe my background, not endorsement of these projects.
+Each project links to its design decisions, evaluation results, and limitations. These academic projects and demos are separate from my work for employers. Institutional names describe my background and do not imply endorsement.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/zansong1129/)
