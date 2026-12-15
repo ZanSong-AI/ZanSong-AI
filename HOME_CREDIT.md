@@ -4,7 +4,7 @@
 
 [← Back to my profile](./README.md)
 
-My undergraduate thesis explored how a credit-risk model could combine information from multiple borrower-history tables and make its output easier to interpret. The research connects my finance background with feature engineering, model evaluation, and AI-assisted reporting.
+My undergraduate thesis explored how a credit-risk model could combine information from multiple borrower-history tables and make its output easier to interpret. The research connects my finance background with feature engineering, model evaluation, and the use of generative models to explain risk scores.
 
 This is a research case study. It is not a deployed lending product, a current benchmark, or a claim of affiliation with Home Credit.
 
